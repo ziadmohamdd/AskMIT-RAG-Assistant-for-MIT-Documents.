@@ -1,4 +1,4 @@
-# 🎓 Smart University Assistant
+# 🎓 AskMIT: RAG Assistant for MIT Documents
 
 A Retrieval-Augmented Generation (RAG) based university assistant that answers questions using information retrieved from a curated document collection. The system combines semantic search with a locally hosted Large Language Model (LLM) to generate grounded answers with cited sources.
 
