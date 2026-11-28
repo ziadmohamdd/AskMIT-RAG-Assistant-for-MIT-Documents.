@@ -1,5 +1,9 @@
 # 🎓 AskMIT: RAG Assistant for MIT Documents
 
+**[Explore the interactive codebase map →](https://ziadmohamdd.github.io/AskMIT-RAG-Assistant-for-MIT-Documents./map/)** · [Architecture map section](#-architecture-map)
+
+[![Interactive codebase map of AskMIT](docs/images/codebase_map.png)](https://ziadmohamdd.github.io/AskMIT-RAG-Assistant-for-MIT-Documents./map/)
+
 A Retrieval-Augmented Generation (RAG) based university assistant that answers questions using information retrieved from a curated document collection. The system combines semantic search with a locally hosted Large Language Model (LLM) to generate grounded answers with cited sources.
 
 ## ✨ Features
@@ -462,7 +466,7 @@ Source-Cited Answer
 
 The architecture separates the data-processing pipeline from the serving layer, allowing the FastAPI backend to reuse a pre-built vector store without rebuilding embeddings for every request.
 
-## 🗺️ Architecture map
+## 🗺 Architecture map
 
 An interactive map of the codebase, made with [Floorplan](https://github.com/haydenschmitty/floorplan): every subsystem, module and file, with a one-line description and the imports between them.
 
