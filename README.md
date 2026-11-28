@@ -462,6 +462,12 @@ Source-Cited Answer
 
 The architecture separates the data-processing pipeline from the serving layer, allowing the FastAPI backend to reuse a pre-built vector store without rebuilding embeddings for every request.
 
+## 🗺️ Architecture map
+
+An interactive map of the codebase, made with [Floorplan](https://github.com/haydenschmitty/floorplan): every subsystem, module and file, with a one-line description and the imports between them.
+
+**[Open the interactive codebase map →](https://ziadmohamdd.github.io/AskMIT-RAG-Assistant-for-MIT-Documents./map/)**
+
 ## 👨‍💻 Author
 
 **Ziad Elsayed & Omar Sayed**
